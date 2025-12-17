@@ -18,3 +18,4 @@ If you are developing a production application, we recommend using TypeScript wi
 
 This project was built so i can master and pratice what i have learnt with state managment Zustand.. after learning and learning i decided to push limit to build something with it.
 
+
